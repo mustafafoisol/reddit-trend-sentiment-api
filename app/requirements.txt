@@ -1,0 +1,18 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+psycopg[binary]==3.2.3
+redis==5.2.1
+
+# Milestone C: Reddit + analysis
+praw==7.8.1
+vaderSentiment==3.3.2
+pytest==8.3.4
+
+# Milestones D/E: observability (OpenTelemetry + Prometheus)
+opentelemetry-sdk==1.29.0
+opentelemetry-exporter-otlp==1.29.0
+opentelemetry-instrumentation-fastapi==0.50b0
+opentelemetry-instrumentation-psycopg==0.50b0
+opentelemetry-instrumentation-redis==0.50b0
+opentelemetry-instrumentation-requests==0.50b0
+prometheus-fastapi-instrumentator==7.0.0
